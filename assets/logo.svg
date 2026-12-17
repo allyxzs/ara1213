@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1213 Stock Assistant logo">
+  <rect width="256" height="256" rx="52" fill="#0b1007"/>
+  <rect x="10" y="10" width="236" height="236" rx="46" fill="none" stroke="#a3e635" stroke-width="4" opacity="0.55"/>
+  <g fill="#a3e635">
+    <rect x="52" y="62" width="10" height="104" rx="2"/>
+    <rect x="70" y="62" width="5" height="104" rx="2"/>
+    <rect x="83" y="62" width="14" height="104" rx="2"/>
+    <rect x="105" y="62" width="6" height="104" rx="2"/>
+    <rect x="119" y="62" width="18" height="104" rx="2"/>
+    <rect x="145" y="62" width="5" height="104" rx="2"/>
+    <rect x="158" y="62" width="11" height="104" rx="2"/>
+    <rect x="177" y="62" width="6" height="104" rx="2"/>
+    <rect x="191" y="62" width="13" height="104" rx="2"/>
+  </g>
+  <rect x="40" y="108" width="176" height="7" rx="3.5" fill="#f43f5e"/>
+  <text x="128" y="206" fill="#ecfccb" font-family="system-ui,sans-serif" font-size="30" font-weight="bold" text-anchor="middle" letter-spacing="6">1213</text>
+</svg>

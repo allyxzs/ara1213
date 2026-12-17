@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="Stock on hand per demo item">
+<rect width="880" height="460" fill="#0b1007"/>
+<text x="70" y="34" fill="#ecfccb" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1213 · Stock Assistant — on hand vs limits</text>
+<text x="70" y="54" fill="#9db98a" font-family="system-ui,sans-serif" font-size="13">Fictional demo items · 2026-12-17 · bar = on hand · white cap = max stock · dashed orange = reorder point</text>
+<g font-family="system-ui,sans-serif">
+<line x1="70" y1="390.0" x2="850" y2="390.0" stroke="#26351c" stroke-width="1"/><text x="60" y="394.0" fill="#9db98a" font-size="12" text-anchor="end">0</text>
+<line x1="70" y1="308.7" x2="850" y2="308.7" stroke="#26351c" stroke-width="1"/><text x="60" y="312.7" fill="#9db98a" font-size="12" text-anchor="end">95</text>
+<line x1="70" y1="227.3" x2="850" y2="227.3" stroke="#26351c" stroke-width="1"/><text x="60" y="231.3" fill="#9db98a" font-size="12" text-anchor="end">190</text>
+<line x1="70" y1="145.2" x2="850" y2="145.2" stroke="#26351c" stroke-width="1"/><text x="60" y="149.2" fill="#9db98a" font-size="12" text-anchor="end">286</text>
+<line x1="70" y1="63.8" x2="850" y2="63.8" stroke="#26351c" stroke-width="1"/><text x="60" y="67.8" fill="#9db98a" font-size="12" text-anchor="end">381</text>
+<rect x="112.0" y="388.3" width="72.0" height="1.7" rx="7" fill="#f87171"/>
+<line x1="104.0" y1="338.6" x2="192.0" y2="338.6" stroke="#ecfccb" stroke-width="3"/>
+<line x1="104.0" y1="368.6" x2="192.0" y2="368.6" stroke="#fb923c" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="148.0" y="378.3" fill="#ecfccb" font-size="14" font-weight="bold" text-anchor="middle">0</text>
+<text x="148.0" y="414" fill="#d9f2c0" font-size="12.5" text-anchor="middle">SKU-001</text>
+<text x="148.0" y="434" fill="#8aa87a" font-size="10.5" text-anchor="middle">Coffee beans 1 kg · out</text>
+<rect x="268.0" y="374.6" width="72.0" height="15.4" rx="7" fill="#facc15"/>
+<line x1="260.0" y1="287.3" x2="348.0" y2="287.3" stroke="#ecfccb" stroke-width="3"/>
+<line x1="260.0" y1="372.9" x2="348.0" y2="372.9" stroke="#fb923c" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="304.0" y="364.6" fill="#ecfccb" font-size="14" font-weight="bold" text-anchor="middle">18</text>
+<text x="304.0" y="414" fill="#d9f2c0" font-size="12.5" text-anchor="middle">SKU-002</text>
+<text x="304.0" y="434" fill="#8aa87a" font-size="10.5" text-anchor="middle">Recycled A4 paper · low</text>
+<rect x="424.0" y="98.9" width="72.0" height="291.1" rx="7" fill="#38bdf8"/>
+<line x1="416.0" y1="218.8" x2="504.0" y2="218.8" stroke="#ecfccb" stroke-width="3"/>
+<line x1="416.0" y1="352.3" x2="504.0" y2="352.3" stroke="#fb923c" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="460.0" y="88.9" fill="#ecfccb" font-size="14" font-weight="bold" text-anchor="middle">340</text>
+<text x="460.0" y="414" fill="#d9f2c0" font-size="12.5" text-anchor="middle">SKU-003</text>
+<text x="460.0" y="434" fill="#8aa87a" font-size="10.5" text-anchor="middle">USB-C cables · over</text>
+<rect x="580.0" y="317.2" width="72.0" height="72.8" rx="7" fill="#a3e635"/>
+<line x1="572.0" y1="261.6" x2="660.0" y2="261.6" stroke="#ecfccb" stroke-width="3"/>
+<line x1="572.0" y1="364.3" x2="660.0" y2="364.3" stroke="#fb923c" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="616.0" y="307.2" fill="#ecfccb" font-size="14" font-weight="bold" text-anchor="middle">85</text>
+<text x="616.0" y="414" fill="#d9f2c0" font-size="12.5" text-anchor="middle">SKU-004</text>
+<text x="616.0" y="434" fill="#8aa87a" font-size="10.5" text-anchor="middle">Hand soap refill · ok</text>
+<rect x="736.0" y="354.0" width="72.0" height="36.0" rx="7" fill="#a3e635"/>
+<line x1="728.0" y1="313.0" x2="816.0" y2="313.0" stroke="#ecfccb" stroke-width="3"/>
+<line x1="728.0" y1="368.6" x2="816.0" y2="368.6" stroke="#fb923c" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="772.0" y="344.0" fill="#ecfccb" font-size="14" font-weight="bold" text-anchor="middle">42</text>
+<text x="772.0" y="414" fill="#d9f2c0" font-size="12.5" text-anchor="middle">SKU-005</text>
+<text x="772.0" y="434" fill="#8aa87a" font-size="10.5" text-anchor="middle">AA batteries (pack) · ok</text>
+</g>
+</svg>
